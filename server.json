@@ -1,0 +1,21 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.tamthatdao/zelviora-docs-mcp",
+  "description": "Read, edit and export .docx, .xlsx and PDF files locally - no upload, no Office 365.",
+  "repository": {
+    "url": "https://github.com/tamthatdao/zelviora-docs-mcp",
+    "source": "github",
+    "id": "1495828268"
+  },
+  "version": "0.1.1",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "zelviora-docs-mcp",
+      "version": "0.1.1",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}
