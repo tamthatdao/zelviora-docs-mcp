@@ -1,6 +1,6 @@
 {
   "name": "zelviora-docs-mcp",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "MCP server that lets an AI agent read and write Word (.docx), PDF and Excel (.xlsx) files on the local machine, with no upload and no cloud round-trip.",
   "type": "module",
   "license": "MIT",
@@ -38,5 +38,6 @@
   "scripts": {
     "start": "node mcp-server/server.mjs",
     "probe": "node scripts/probe.mjs"
-  }
+  },
+  "mcpName": "io.github.tamthatdao/zelviora-docs-mcp"
 }
